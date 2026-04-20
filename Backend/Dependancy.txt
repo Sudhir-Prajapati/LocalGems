@@ -1,0 +1,13 @@
+npm init --y
+npm i express
+npm i mongoose
+npm i nodemon
+npm i dotenv
+npm i cors
+
+npm i bcrypt // for the password encrpted
+npm i jsonwebtoken // for the token store 
+
+npm i cloudinary 
+npm i multer
+    
